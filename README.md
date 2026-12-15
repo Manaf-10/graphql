@@ -2,7 +2,7 @@
 
 A simple profile page that shows your Reboot01 school data, using the platform's GraphQL API.
 
-**Live site:** https://manaf-10.github.io/
+**Live site:** https://manaf-10.github.io/graphql/
 
 ## Features
 
