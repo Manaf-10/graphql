@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GraphQL Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Login page -->
+  <div id="login-page" class="hidden">
+    <form id="login-form" class="card login">
+      <h1>Sign in</h1>
+      <input id="identifier" placeholder="Username or email" autocomplete="username" required>
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+      <button type="submit">Log in</button>
+      <p id="error" class="error"></p>
+    </form>
+  </div>
+
+  <!-- Profile page -->
+  <div id="profile-page" class="hidden">
+    <header>
+      <h1 id="welcome">Loading...</h1>
+      <button id="logout">Log out</button>
+    </header>
+
+    <main>
+      <section class="cards">
+        <div class="card">
+          <h2>User</h2>
+          <div id="user-info"></div>
+        </div>
+        <div class="card">
+          <h2>Total XP</h2>
+          <p class="big" id="xp-total"></p>
+        </div>
+        <div class="card">
+          <h2>Audit ratio</h2>
+          <p class="big" id="audit-ratio"></p>
+        </div>
+        <div class="card">
+          <h2>Projects</h2>
+          <p class="big" id="projects-count"></p>
+        </div>
+      </section>
+
+      <h2 class="section-title">Statistics</h2>
+      <section class="graphs">
+        <div class="card wide">
+          <h2>XP over time</h2>
+          <div id="graph-xp-time"></div>
+        </div>
+        <div class="card wide">
+          <h2>XP by project (top 10)</h2>
+          <div id="graph-xp-project"></div>
+        </div>
+        <div class="card">
+          <h2>Audits</h2>
+          <div id="graph-audits"></div>
+        </div>
+        <div class="card">
+          <h2>Project results (pass / fail)</h2>
+          <div id="graph-pass-fail"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

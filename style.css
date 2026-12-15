@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0f1115;
+  color: #e5e7eb;
+}
+
+.hidden {
+  display: none !important;
+}
+
+h1, h2 {
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 16px;
+  color: #9ca3af;
+}
+
+.card {
+  background: #1a1d24;
+  border: 1px solid #2a2e37;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+input, button {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #374151;
+  background: #0f1115;
+  color: #e5e7eb;
+  margin-bottom: 12px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+button {
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+/* Login */
+#login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login {
+  width: 100%;
+  max-width: 340px;
+}
+
+.login button {
+  width: 100%;
+}
+
+.error {
+  color: #f87171;
+  min-height: 1em;
+  margin: 12px 0 0;
+}
+
+/* Profile */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #1a1d24;
+  border-bottom: 1px solid #2a2e37;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.cards, .graphs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.graphs {
+  grid-template-columns: 1fr 1fr;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.section-title {
+  margin: 32px 0 12px;
+  font-size: 20px;
+  color: #e5e7eb;
+}
+
+.big {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.muted {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+/* SVG graphs */
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+svg text {
+  font-size: 12px;
+  fill: #9ca3af;
+}
+
+.axis {
+  stroke: #374151;
+}
+
+.line {
+  fill: none;
+  stroke: #3b82f6;
+  stroke-width: 2;
+}
+
+.dot {
+  fill: #3b82f6;
+}
+
+.bar {
+  fill: #3b82f6;
+}
+
+.dot:hover, .bar:hover {
+  fill: #f59e0b;
+}
+
+@media (max-width: 700px) {
+  .graphs {
+    grid-template-columns: 1fr;
+  }
+}
